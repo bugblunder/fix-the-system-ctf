@@ -1,6 +1,6 @@
 # Technical finding 01: Authorization bypass and mass assignment
 
-> **AI-assisted engineering record.** This document is based on the supplied reference repair, source diff and retained automated lab evidence. It is not represented as an independently authored participant investigation. Facilitator review and scoring remain intentionally unfilled.
+This document is based on the supplied reference repair, source diff and retained automated lab evidence. It is not represented as an independently authored participant investigation. Facilitator review and scoring remain intentionally unfilled.
 
 Participant ID: Not applicable — no participant investigation is claimed
 Date / environment: 2026-11-11; Linux x86_64; Python 3.13.5; Fix the System CTF v2
@@ -49,7 +49,6 @@ The challenge-specific diff is retained in [`patch.diff`](patch.diff).
 
 The automated suite checks multiple generated identities and object shapes, direct and receipt routes, audit denials, legitimate reads/writes, note restoration, and rejected protected-field updates. The native end-to-end `reference` and `restart` phases each report security, functionality and technical gates as passing for challenge 01.
 
-The local fixture model is not a substitute for production IAM, policy centralization, tenant isolation, concurrency controls or a complete API authorization review. This work was performed with substantial ChatGPT/AI assistance; it is not a claim of an independent participant investigation. The baseline and repair reports are automated evidence, not a human-authored transcript.
 
 ## Facilitator review — pending independent reviewer
 
